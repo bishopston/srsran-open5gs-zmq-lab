@@ -1,0 +1,12 @@
+# build artifacts
+build/
+*.o
+*.log
+
+# runtime
+pcap/
+logs/
+
+# secrets
+.env
+
